@@ -162,3 +162,12 @@ body
 {
     text-decoration: underline;
 }
+
+body #copyright
+{
+    color: #fff;
+    position: fixed;
+    bottom: 10px;
+    right: 15px;
+    font-size: 13px;
+}
